@@ -1,0 +1,129 @@
+{
+  "name": "Asad Siddiqui",
+  "email": "workspaceasad2@gmail.com",
+  "phone": null,
+  "address": null,
+  "linkedin": null,
+  "github": null,
+  "portfolio": null,
+  "summary": "Aspiring Computer Engineer with a strong foundation in software development, machine learning and AI technologies. Skilled in designing and deploying robust applications. Passionate about leveraging machine learning and software engineering principles to build innovative solutions. I aim to apply my technical expertise to create innovative solutions that solve real-world problems. Seeking to contribute to cutting-edge projects, contribute to dynamic teams and grow as a professional in a challenging role.",
+  "skills": [
+    "Python",
+    "Golang",
+    "JavaScript",
+    "TypeScript",
+    "PHP",
+    "C",
+    "C++",
+    "Scikit-learn",
+    "TensorFlow",
+    "Pandas",
+    "NumPy",
+    "Ollama",
+    "Langchain",
+    "FastAPI",
+    "Flask",
+    "Nextjs",
+    "Laravel",
+    "Docker",
+    "Jenkins",
+    "Git",
+    "Kubernetes",
+    "SQL",
+    "REST APIs",
+    "Version Control (Git)",
+    "Data Visualization"
+  ],
+  "certifications": [
+    "Full Stack Web Development Course Issued by 100xdevs, 2024"
+  ],
+  "achievements": [],
+  "languages": [],
+  "experience": [
+    {
+      "company": "Compozent",
+      "endDate": "Jan 2025",
+      "position": "Junior AI Intern",
+      "startDate": "Dec 2024",
+      "description": "Gained hands-on experience in Python programming, API development using Flask, and deploying ML models as APIs. Worked with Large Language Models (LLMs), built an AI Chatbot, and explored Retrieval-Augmented Generation (RAG) techniques. Completed a machine learning and AI project by training a model and using tools like Ollama, with a focus on real-world applications.",
+      "achievements": [
+        "Gained hands-on experience in Python programming, API development using Flask, and deploying ML models as APIs.",
+        "Worked with Large Language Models (LLMs), built an AI Chatbot, and explored Retrieval-Augmented Generation (RAG) techniques.",
+        "Completed a machine learning and AI project by training a model and using tools like Ollama, with a focus on real-world applications."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "link": null,
+      "title": "Smart AI Learning Assistant",
+      "highlights": [
+        "Leveraged machine learning models to analyze and predict student performance.",
+        "Utilized Natural Language Processing (NLP) for interactive user communication.",
+        "Developed a chatbot to assist users in navigating resources, answering queries and solving doubts, and providing instant support.",
+        "Created personalized roadmaps and learning paths based on individual goals and progress",
+        "Designed engaging tools like flashcards and quizzes to enhance retention and test knowledge."
+      ],
+      "description": "An intelligent platform designed to assist users in learning by providing personalized suggestions and managing resources.",
+      "technologiesUsed": [
+        "Python",
+        "TensorFlow",
+        "Flask",
+        "Nextjs"
+      ]
+    },
+    {
+      "link": null,
+      "title": "Smart Inventory Management System using Demand Forecasting",
+      "highlights": [
+        "Developed demand prediction models using historical sales data and external factors.",
+        "Created a real-time analytics dashboard to monitor inventory performance.",
+        "Recommended optimal stock levels to prevent overstocking and stockouts.",
+        "Integrated QR code technology"
+      ],
+      "description": "A system that predicts future product demand and recommends optimal inventory levels using machine learning.",
+      "technologiesUsed": [
+        "Python",
+        "ARIMA",
+        "Flask",
+        "Nextjs"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering in Computer Engineering",
+      "school": "Street City College",
+      "endDate": "pursuing",
+      "startDate": "Oct 2022",
+      "cgpaOrPercentage": "8.69"
+    },
+    {
+      "degree": "12th - HSC Board",
+      "school": "Street city high school",
+      "endDate": "2022",
+      "startDate": null,
+      "cgpaOrPercentage": "83.67%"
+    },
+    {
+      "degree": "10th - SSC Board",
+      "school": "Street city academy",
+      "endDate": "2020",
+      "startDate": null,
+      "cgpaOrPercentage": "94%"
+    }
+  ],
+  "yearsOfExperience": "0.1",
+  "primaryResumeId": "850591b3-766d-4f19-a751-6bc03a6eed76",
+  "roles": [
+    "Software Engineer",
+    "Full Stack Developer"
+  ],
+  "type": [
+    "full-time"
+  ],
+  "mode": [
+    "remote"
+  ],
+  "location": []
+}

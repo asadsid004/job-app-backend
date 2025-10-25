@@ -33,5 +33,14 @@
         "y": 0
       }
     }
+  },
+  {
+    "id": "job-search",
+    "config": {
+      "steps/job-search/job-search-api.step.ts": {
+        "x": 0,
+        "y": 0
+      }
+    }
   }
 ]
